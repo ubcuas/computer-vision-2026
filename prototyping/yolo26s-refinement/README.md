@@ -2,7 +2,7 @@
 
 [Notebook](YOLO26s_Refinement.ipynb) · [Experiment record](../../docs/experiments/summaries/2026-11-20-yolo26s-refinement-preparation.md) · [Recipe](recipe.json)
 
-The first attempt failed before saving an epoch. Recovery is queued as `deer-yolo26s-refinement-recovery-1.service` on greglinux. Open the notebook there to view progress; leave `START_TRAINING=False` so it doesn't start another job.
+The first attempt failed before saving an epoch. Recovery was queued as `deer-yolo26s-refinement-recovery-1.service` on greglinux; its current outcome is unverified (server unreachable on 2026-12-05). Open the notebook there to view progress; leave `START_TRAINING=False` so it doesn't start another job.
 
 - Code: `/home/mrd/yolo26s_refinement/code`
 - Data: `/home/mrd/deer-data/Deer Training Dataset v3`
