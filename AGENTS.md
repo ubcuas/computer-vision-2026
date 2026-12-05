@@ -4,7 +4,7 @@
 
 - This repository contains computer-vision work for the UBC Uncrewed Aircraft Systems team.
 - The current competition focus is Task 1 of the 2027 Aerial Evolution Association of Canada student competition: surveying deer from a UAV.
-- The current known rules baseline is the 2027 AEAC CONOPS v1.0 dated 2026-09-08. Verify competition-critical details against the latest official document and organizer clarifications before relying on them.
+- Check the competition source register for the current rules baseline. Verify competition-critical details against the latest official document and organizer clarifications before relying on them.
 - Put individual model prototypes under `prototyping/`.
 - Put reusable dataset loaders under `dataloaders/` so experiments use consistent loading and evaluation behavior.
 
@@ -12,7 +12,7 @@
 
 - Read `README.md` for repository orientation.
 - Read `docs/README.md` for the documentation map, ownership boundaries, and update rules.
-- For Task 1 work, read `docs/competition/task-1.md` and check `docs/competition/ambiguities.md` for unresolved questions.
+- Read `docs/competition/task-1.md` or `docs/competition/task-2.md` for the relevant task and check `docs/competition/ambiguities.md` for unresolved questions.
 - Use `docs/competition/source-register.md` to verify the version and provenance of competition information.
 - Follow `docs/experiments/README.md` when a run produces evidence worth preserving.
 - Follow `docs/datasets/README.md` before adding or using a dataset.

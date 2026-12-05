@@ -10,6 +10,7 @@ The current focus is Task 1, the Herd Survey: detect and count deer decoys, grou
 - [`CONTRIBUTING.md`](CONTRIBUTING.md): lightweight contribution and handoff workflow.
 - [`docs/README.md`](docs/README.md): documentation map explaining what each file owns and when to update it.
 - [`docs/competition/task-1.md`](docs/competition/task-1.md): confirmed Task 1 requirements and the current CV decomposition.
+- [`docs/competition/task-2.md`](docs/competition/task-2.md): Task 2 requirements and proposed CV work.
 - [`docs/competition/ambiguities.md`](docs/competition/ambiguities.md): unresolved competition and engineering questions.
 - [`docs/experiments/README.md`](docs/experiments/README.md): how to preserve useful experimental evidence.
 - [`docs/datasets/README.md`](docs/datasets/README.md): dataset documentation expectations.
