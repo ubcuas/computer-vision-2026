@@ -44,3 +44,11 @@ Following Gurnek's review, a self-contained `UAS/Deer Training Dataset v2` packa
 ## Current Gurnek dataset: v3
 
 [Deer v3 data card](deer-v3.md) supersedes the v1/v2 selections for the next experiments. [Loader and frozen inventory](../../dataloaders/deer_v3/README.md). It includes grouped Young Deer and capture-date AWIR evaluation, site-grouped BAMBI, and source-key-confirmed decoy negatives. The final archive used for training includes 454 reviewed aerial Rucervus images. Images stay external; request the archive from the CV team and check its hash in the loader metadata. Licensing/quality limitations remain in the package README; do not equate the local frozen split with team-wide approval or pristine competition data.
+
+## AI-generated deer evaluation set
+
+User-supplied `Ai_Generated` snapshot evaluated on 2026-12-05. The local package contains 99 original JPEGs, 99 per-image YOLO label files (class 0), 305 deer boxes, a COCO export, and `counts.csv`. The CSV marks all 99 images as `reviewed_corrected`. The whole set was used for evaluation and every frame contains at least one labeled deer. The evaluated inputs are stored in a private Kaggle dataset. Request access from the dataset owner. Generator, generation settings, and redistribution terms are unverified.
+
+- Local `counts.csv` SHA-256: `4895216e18cdae8872c86ae84628b44c343973d45194507563fb1611e9bff3d4`.
+- Local `annotations_coco.json` SHA-256: `946dd0b1c1d90b7f458cbdbA40a4ccd38a6e247d73647049a58a39d670df1d2a`.
+- [Evaluation record](../experiments/summaries/2026-12-05-deer-v3-synthetic-eval.md).
