@@ -8,7 +8,7 @@ The goal is to preserve useful knowledge without turning every investigation int
 
 1. Read the root `README.md` for the project purpose and repository layout.
 2. Read `CONTRIBUTING.md` for the lightweight working and review process.
-3. Read `competition/task-1.md` for the current Task 1 requirements and CV workstreams.
+3. Read `competition/task-1.md` or `competition/task-2.md` for the relevant requirements and CV workstreams.
 4. Check `competition/ambiguities.md` before relying on an interpretation of an unclear rule.
 5. Use the file map below to find the relevant dataset, experiment, or decision context.
 
@@ -40,6 +40,7 @@ The goal is to preserve useful knowledge without turning every investigation int
 | `/docs/competition/sources/` | Unmodified copies of official competition documents | Exact official wording or figures matter | A new official version or supplemental document is published; add a new file and never rewrite an existing source |
 | `/docs/competition/source-register.md` | Source provenance, version, integrity, and current/superseded status | Verifying whether competition information is current | An official source or written organizer clarification is added, checked, revised, or superseded |
 | `/docs/competition/task-1.md` | Concise confirmed requirements, scoring context, CV decomposition, and research direction | Working on Task 1 design, data, models, evaluation, or reporting | Confirmed requirements, reviewed implications, workstreams, or well-supported research direction changes |
+| `/docs/competition/task-2.md` | Confirmed requirements, scoring, and proposed CV work | Working on target identification or sample localization for Task 2 | Rules, reviewed implications, or CV workstreams change |
 | `/docs/competition/ambiguities.md` | Unresolved rules questions and engineering unknowns | A rule or constraint is unclear | A question is discovered, clarified, resolved, or materially reframed; preserve the evidence and resolution type |
 
 ### Datasets, experiments, and decisions

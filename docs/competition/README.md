@@ -7,6 +7,7 @@ This directory separates official competition sources from the team's interpreta
 - `sources/`: preserved copies of official documents. Do not edit these files.
 - `source-register.md`: provenance, version, integrity, and status of each source.
 - `task-1.md`: concise Task 1 requirements and the current computer-vision decomposition.
+- `task-2.md`: Tag, Track, and Sample requirements, scoring, and proposed CV work.
 - `ambiguities.md`: questions that require organizer clarification, team decisions, or experiments.
 
 ## Information hierarchy

@@ -1,7 +1,7 @@
 # Task 1: Herd Survey
 
 - Status: working team summary
-- Rules baseline: 2027 AEAC CONOPS v1.0, dated 2026-09-08, section 5.2.3 and Table 5
+- Rules baseline: 2027 AEAC CONOPS v1.1, dated 2026-11-01, section 5.2.3, Table 5, and Appendix F
 - Authority: the official CONOPS and written organizer clarifications take precedence over this summary
 
 ## Objective
@@ -16,6 +16,7 @@ Survey the defined search area with one UAV and report every deer decoy, the dee
 - Deer may have antlers or no antlers.
 - Some deer have laminated paper ear tags.
 - A tag has the same unique code on both faces.
+- Tags may be in any orientation (Appendix F Q26).
 - The tag code is two capitalized alphanumeric characters. The CONOPS describes the font as 85 pt, approximately 3 cm, or greater.
 
 ### Required report contents
